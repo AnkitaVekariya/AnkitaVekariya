@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f3ff"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient><linearGradient id="ic" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0891b2"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#6d28d9" fill-opacity=".07"/></pattern>
+<clipPath id="card"><rect x="6" y="6" width="588" height="238" rx="16"/></clipPath></defs>
+<style>.mono{font-family:'JetBrains Mono','Fira Code',Consolas,Menlo,'DejaVu Sans Mono',monospace}.sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Helvetica,Arial,sans-serif}.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.8s ease-out infinite;animation-delay:-2.2s}.sweep{animation:sweep 4s ease-in-out infinite;animation-delay:-2.2s}.arrow{animation:bob 2s ease-in-out infinite;animation-delay:-2.2s}.glow{animation:glow 5s ease-in-out infinite;animation-delay:-2.2s}@keyframes ring{0%{transform:scale(1);opacity:.55}80%,100%{transform:scale(1.45);opacity:0}}@keyframes sweep{0%{transform:translateX(-160px)}60%,100%{transform:translateX(640px)}}@keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}@keyframes glow{0%,100%{opacity:.10;transform:translate(0,0)}50%{opacity:.22;transform:translate(-40px,10px)}}</style>
+<g clip-path="url(#card)"><rect width="600" height="250" fill="url(#bg)"/><rect width="600" height="250" fill="url(#dots)"/>
+<circle class="glow" cx="520" cy="60" r="150" fill="url(#gl)"/><rect x="6" y="6" width="588" height="5" fill="url(#ic)"/><rect class="sweep" x="0" y="6" width="140" height="5" fill="url(#sh)"/></g>
+<rect x="6.5" y="6.5" width="587" height="237" rx="16" fill="none" stroke="#ddd6fe" stroke-width="1.5"/>
+<rect class="ring" x="30" y="34" width="52" height="52" rx="14" fill="none" stroke="#0891b2" stroke-width="2"/><rect x="30" y="34" width="52" height="52" rx="14" fill="url(#ic)"/>
+<g transform="translate(56 60)"><path d="M-10 -15 h13 l8 8 v22 h-21z M3 -15 v8 h8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><path d="M-5 0 h11 M-5 6 h11" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></g>
+<text class="mono" x="100" y="52" fill="#0891b2" font-size="12" letter-spacing="1.6" font-weight="600">NLP · EMBEDDINGS</text>
+<text class="sans" x="100" y="80" fill="#0f172a" font-size="23" font-weight="700">Resume Matcher</text>
+<path class="arrow" d="M556 38 l12 0 l0 12 M568 38 l-14 14" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="sans" x="30" y="122" fill="#475569" font-size="16">Ranks resumes against a job description with semantic</text>
+<text class="sans" x="30" y="145" fill="#475569" font-size="16">similarity and skill matching, shown on an explainable</text>
+<text class="sans" x="30" y="168" fill="#475569" font-size="16">dashboard.</text>
+<rect x="30" y="196" width="174" height="26" rx="13" fill="#f5f3ff" stroke="#ddd6fe"/>
+<text class="mono" x="117.0" y="213.5" fill="#6d28d9" font-size="12" text-anchor="middle">SentenceTransformers</text>
+<rect x="212" y="196" width="60" height="26" rx="13" fill="#f5f3ff" stroke="#ddd6fe"/>
+<text class="mono" x="242.0" y="213.5" fill="#6d28d9" font-size="12" text-anchor="middle">Flask</text>
+</svg>

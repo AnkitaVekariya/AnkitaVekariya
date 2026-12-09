@@ -65,44 +65,18 @@ class Ankita:
 
 ## 🧪 Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/Multi-Tenant-WhatsApp-AI-Agent-Platform-for-Real-Estate-Agencies">💬 Multi-Tenant WhatsApp AI Agent</a></h3>
-      <p>One deployment serves many real-estate agencies, each with its own WhatsApp number, listings and leads. Tenant isolation enforced at transport and tool layers, covered by 15 isolation tests.</p>
-      <sub><code>FastAPI</code> <code>PostgreSQL</code> <code>Twilio</code> <code>LLM tool calling</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/AI-Interviewer-MCP">🎯 AI Interviewer MCP</a></h3>
-      <p>Technical-interview agent over Model Context Protocol (SSE). Parses resumes, generates questions and scores answers, with an HR analytics dashboard.</p>
-      <sub><code>FastAPI</code> <code>FastMCP</code> <code>PostgreSQL</code> <code>Streamlit</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/computer-archaeology-agent">🔍 Computer Archaeology Agent</a></h3>
-      <p>Read-only forensic agent that surveys your filesystem, git repos, processes and packages, ranks findings by novelty and digs into the top one.</p>
-      <sub><code>Python</code> <code>uv</code> <code>OpenRouter</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/auto-annotate">🏷️ Auto-Annotate</a></h3>
-      <p>Auto-annotates medicine label photos with a Qwen VLM, returning region-level boxes for product name and batch/MRP/expiry.</p>
-      <sub><code>Qwen VLM</code> <code>Gradio</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/resume-matcher">📄 Resume Matcher</a></h3>
-      <p>Ranks resumes against a job description with semantic similarity and skill matching, on an explainable dashboard.</p>
-      <sub><code>SentenceTransformers</code> <code>Flask</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/AnkitaVekariya/linkedin-ai-writing-assistant">✍️ LinkedIn AI Writing Assistant</a></h3>
-      <p>Generates LinkedIn posts by topic, tone and writing style using few-shot prompting.</p>
-      <sub><code>LLMs</code> <code>Streamlit</code> <code>SQLite</code></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/AnkitaVekariya/Multi-Tenant-WhatsApp-AI-Agent-Platform-for-Real-Estate-Agencies"><img src="card-whatsapp.svg" alt="WhatsApp AI Agent Platform" width="49%" /></a>
+  <a href="https://github.com/AnkitaVekariya/AI-Interviewer-MCP"><img src="card-interviewer.svg" alt="AI Interviewer MCP" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AnkitaVekariya/computer-archaeology-agent"><img src="card-archaeology.svg" alt="Computer Archaeology Agent" width="49%" /></a>
+  <a href="https://github.com/AnkitaVekariya/auto-annotate"><img src="card-annotate.svg" alt="Auto-Annotate" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/AnkitaVekariya/resume-matcher"><img src="card-resume.svg" alt="Resume Matcher" width="49%" /></a>
+  <a href="https://github.com/AnkitaVekariya/linkedin-ai-writing-assistant"><img src="card-linkedin.svg" alt="LinkedIn AI Writing Assistant" width="49%" /></a>
+</p>
 
 ---
 
