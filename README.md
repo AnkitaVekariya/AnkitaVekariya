@@ -55,16 +55,6 @@ class Ankita:
 
 ## ⚡ What I build
 
-```mermaid
-flowchart LR
-    U(["User<br/>voice · WhatsApp · ChatGPT/Claude"]) --> O{"Orchestrator<br/>agent"}
-    O --> S["Agent skills<br/>& tools"]
-    O --> M[("Persistent<br/>memory")]
-    O --> L["Self-hosted LLM<br/>vLLM · SGLang"]
-    S --> R(["Action<br/>order placed · answer · report"])
-    L --> R
-```
-
 - 🤖 **AI agents and MCP servers**: an orchestrator routing to agent skills, with persistent memory and scheduled automations, exposed over MCP so they work inside ChatGPT or Claude
 - 💬 **WhatsApp AI agents**: natural-language Q&A and end-to-end ordering, multi-tenant with strict tenant isolation
 - 🎙️ **Real-time voice agents**: streaming VAD → STT → LLM → TTS pipelines for Indian languages
