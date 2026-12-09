@@ -39,13 +39,13 @@ AI/ML engineer from Ahmedabad, India. I build agentic AI systems that run in pro
 
 ## Tech stack
 
-**Languages and databases:** Python, SQL, PostgreSQL, SQLite, Java
-**GenAI and agents:** LLMs, multi-agent systems, MCP, RAG, LangChain, vector databases, prompt engineering
-**LLM serving:** vLLM, SGLang, LiteLLM, AWQ/FP8 quantization
-**Speech and vision:** VAD, STT, TTS, YOLO, OCR, ONNX, CVAT, Nuclio
-**ML/DL:** scikit-learn, TensorFlow, Hugging Face Transformers, SentenceTransformers
-**Backend and frontend:** FastAPI, Flask, NestJS, Vue.js, Streamlit, Twilio
-**Tools:** Git, Linux, Jupyter, Power BI
+- **Languages and databases:** Python, SQL, PostgreSQL, SQLite, Java
+- **GenAI and agents:** LLMs, multi-agent systems, MCP, RAG, LangChain, vector databases, prompt engineering
+- **LLM serving:** vLLM, SGLang, LiteLLM, AWQ/FP8 quantization
+- **Speech and vision:** VAD, STT, TTS, YOLO, OCR, ONNX, CVAT, Nuclio
+- **ML/DL:** scikit-learn, TensorFlow, Hugging Face Transformers, SentenceTransformers
+- **Backend and frontend:** FastAPI, Flask, NestJS, Vue.js, Streamlit, Twilio
+- **Tools:** Git, Linux, Jupyter, Power BI
 
 ---
 
