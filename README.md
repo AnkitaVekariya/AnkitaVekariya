@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Ankita Vekariya, AI/ML Engineer" width="100%" />
+  <img src="banner.svg" alt="Ankita Vekariya, AI/ML Engineer" width="100%" />
 </p>
 
 <p align="center">
